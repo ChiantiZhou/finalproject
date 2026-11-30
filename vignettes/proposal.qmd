@@ -7,14 +7,8 @@ Dear BST260 Teaching Team, Fall 2026,
 
 For my final project, I plan to write two vignettes using datasets from our course.
 
-Topic 1:
-Do the Months with the Most Waterborne Disease Outbreaks Also Have the Most Reported Cases?
-I plan to use the CDC waterborne disease outbreak dataset (waterborne) from the BST260 course R package to see whether the months with the most outbreaks are also the months with the most reported cases. I am interested in whether high case totals reflect more frequent outbreaks or a few large outbreaks.
+Topic 1 — Do a Few Large Outbreaks Drive the Peak in Reported Waterborne Disease Cases?
+I will use the CDC waterborne disease outbreak dataset (waterborne) from the course R package to examine whether the calendar month with the most reported cases had more outbreaks, typically larger outbreaks, or a few unusually large ones. I will group outbreaks by start month across years and compare the number of outbreaks, total reported cases, and median cases per outbreak. I will then recalculate the monthly case totals after excluding the three largest outbreaks to see whether the peak month changes. I will describe how missing start dates and case counts affect the comparisons.
 
-I will first check for missing outbreak start dates and case counts. Then I will group outbreaks by their start month and use two bar charts with the same month labels to compare the number of outbreaks and the total number of reported cases associated with outbreaks that began in each month. If the two charts peak in different months, I will look at the month with the highest case total and calculate what proportion of its reported cases came from the largest few outbreaks. Finally, I will discuss how missing start dates or case counts might affect the comparison.
-
-Topic 2:
-Parent and Child Heights in the Galton Data
-Using the Galton family height data from our BST260 problem set, I want to see whether the relationship between parents’ average height and their adult children’s height is similar for sons and daughters.
-
-The analysis will start with a summary of sons’ and daughters’ heights, followed by a scatterplot with a fitted line for each group. A linear regression will estimate how much taller sons and daughters tend to be, on average, for each additional inch in their parents’ average height. Since some families contribute more than one child, I’ll also consider how similarities between siblings could affect the uncertainty of those estimates.
+Topic 2 — Parental Height and Adult Height in Sons and Daughters
+I will use GaltonFamilies from the HistData package, which we used in a BST260 problem set, to ask whether fathers’ and mothers’ heights are associated differently with adult height in sons and daughters. I will summarize and plot the height measurements, then fit a regression model with both parents’ heights and an interaction between each parent’s height and child sex. This will let me compare the estimated associations for sons and daughters while accounting for the other parent’s height. I will account for siblings from the same family when calculating confidence intervals and discuss the limitations of the historical sample.
