@@ -11,7 +11,7 @@ Description: Provides public health datasets for the BST260 final project.
     homicide rates, and firearm legislation. Provides documentation to support
     exploration and interpretation of these datasets.
 Depends: R (>= 4.5.0)
-Suggests: knitr, testthat, rmarkdown, pkgdown
+Suggests: knitr, testthat, rmarkdown, pkgdown, quarto
 License: Artistic-2.0
 VignetteBuilder: quarto
 Encoding: UTF-8

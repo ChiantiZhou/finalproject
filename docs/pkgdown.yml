@@ -3,8 +3,11 @@ pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   instructions: instructions.html
+  project_plan: project_plan.html
+  proposal: proposal.html
   stubs: stubs.html
-last_built: 2026-11-16T15:22Z
+  waterborne-seasonality: waterborne-seasonality.html
+last_built: 2026-12-10T07:00Z
 urls:
   reference: https://ChiantiZhou.github.io/finalproject/reference
   article: https://ChiantiZhou.github.io/finalproject/articles
