@@ -5,14 +5,14 @@
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>Waterborne outbreak analysis plan • finalproject</title>
+<title>BST260 Final Project Analysis Plan • finalproject</title>
 <script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
 <script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><script src="project_plan_files/libs/quarto-html/popper.min.js"></script><script src="project_plan_files/libs/quarto-html/tippy.umd.min.js"></script><link href="project_plan_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="project_plan_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Waterborne outbreak analysis plan">
+<!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="BST260 Final Project Analysis Plan">
 </head>
 <body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -35,8 +35,9 @@
 <li class="active nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
-<li><a class="dropdown-item" href="../articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
-    <li><a class="dropdown-item" href="../articles/project_plan.html">Waterborne outbreak analysis plan</a></li>
+<li><a class="dropdown-item" href="../articles/galton-family-heights.html">Parental Height and Adult Height in Sons and Daughters</a></li>
+    <li><a class="dropdown-item" href="../articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
+    <li><a class="dropdown-item" href="../articles/project_plan.html">BST260 Final Project Analysis Plan</a></li>
     <li><a class="dropdown-item" href="../articles/proposal.html">BST260 Final Project Proposal</a></li>
     <li><a class="dropdown-item" href="../articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
     <li><a class="dropdown-item" href="../articles/waterborne-seasonality.html">Do a Few Large Outbreaks Drive the Peak in Reported Waterborne Disease Cases?</a></li>
@@ -57,7 +58,7 @@
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
 
-      <h1>Waterborne outbreak analysis plan</h1>
+      <h1>BST260 Final Project Analysis Plan</h1>
 
       <p class="author">Zihan Zhou</p>
 
@@ -71,18 +72,32 @@
 
 
 
-    <section class="level2"><h2 id="research-question">Research question<a class="anchor" aria-label="anchor" href="#research-question"></a>
+    <section class="level2"><h2 id="topic-1-waterborne-outbreaks">Topic 1 — Waterborne outbreaks<a class="anchor" aria-label="anchor" href="#topic-1-waterborne-outbreaks"></a>
 </h2>
+<section class="level3"><h3 id="research-question">Research question<a class="anchor" aria-label="anchor" href="#research-question"></a>
+</h3>
 <p>Across U.S. outbreaks classified by CDC as primarily waterborne, does the onset month with the most reported primary illnesses have more outbreaks, larger typical outbreaks, or a few exceptionally large outbreaks?</p>
-</section><section class="level2"><h2 id="population-and-variables">Population and variables<a class="anchor" aria-label="anchor" href="#population-and-variables"></a>
-</h2>
+</section><section class="level3"><h3 id="population-and-variables">Population and variables<a class="anchor" aria-label="anchor" href="#population-and-variables"></a>
+</h3>
 <p>The unit is one outbreak report in the course package’s National Outbreak Reporting System snapshot. Include records with <code>primary_mode == "Water"</code> from all available reporting jurisdictions and years. The exposure is the calendar month of the earliest reported illness onset, coded as a 12-level categorical variable. The outcome is the outbreak’s reported estimated number of primary illnesses, a discrete count.</p>
 <p>Treat an absent or invalid month as missing and exclude that record from month-specific summaries. Count reports with known months even if the illness count is missing. Use available illness counts for totals and size summaries and report the number missing.</p>
-</section><section class="level2"><h2 id="analysis">Analysis<a class="anchor" aria-label="anchor" href="#analysis"></a>
-</h2>
+</section><section class="level3"><h3 id="analysis">Analysis<a class="anchor" aria-label="anchor" href="#analysis"></a>
+</h3>
 <p>Pool years and compare monthly outbreak counts, total primary illnesses, and median outbreak size. Compare the month with the most illnesses with the month with the most outbreaks and the months with the largest medians. Rank outbreaks with a valid month and case count nationally, exclude the three largest, and recompute monthly illness totals. Resolve any ties at the exclusion cutoff by CDC row identifier.</p>
 <p>This descriptive analysis uses unadjusted totals. Reporting year, jurisdiction, and water exposure setting may influence the seasonal composition of reported outbreaks. These are priorities for a follow-up stratified analysis where comparable coverage is available.</p>
-</section><script id="quarto-html-after-body" type="application/javascript">
+</section></section><section class="level2"><h2 id="topic-2-parental-height-and-adult-height">Topic 2 — Parental height and adult height<a class="anchor" aria-label="anchor" href="#topic-2-parental-height-and-adult-height"></a>
+</h2>
+<section class="level3"><h3 id="research-question-1">Research question<a class="anchor" aria-label="anchor" href="#research-question-1"></a>
+</h3>
+<p>Does the association between each parent’s height and adult child height differ between sons and daughters in Galton’s historical family sample?</p>
+</section><section class="level3"><h3 id="population-and-variables-1">Population and variables<a class="anchor" aria-label="anchor" href="#population-and-variables-1"></a>
+</h3>
+<p>Each observation is one adult child in <code><a href="https://friendly.github.io/HistData/reference/GaltonFamilies.html" class="external-link">HistData::GaltonFamilies</a></code>. The predictors are father’s height and mother’s height, both continuous and measured in inches, and the child’s recorded sex as a categorical variable. The outcome is adult child height in inches. Use the family ID to identify siblings.</p>
+<p>Use complete cases for the family ID, both parental heights, recorded sex, and adult child height. Report how many rows this rule excludes from the packaged dataset.</p>
+</section><section class="level3"><h3 id="analysis-1">Analysis<a class="anchor" aria-label="anchor" href="#analysis-1"></a>
+</h3>
+<p>Summarize parental heights once per family and adult child heights by recorded sex. Fit one linear model with both parents’ heights, child sex, and an interaction between each parent’s height and child sex. Estimate each parent’s slope for sons and daughters while holding the other parent’s height fixed. Compare the slopes directly using the sons-minus-daughters contrasts. Calculate 95% confidence intervals with standard errors clustered by family to account for related observations. Interpret the estimates as associations in this historical sample.</p>
+</section></section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);

@@ -166,15 +166,11 @@ drinking-water and recreational-water outbreaks separately.
 
 ## Use of AI
 
-In my proposal, I chose the research question and planned to compare
-monthly outbreak counts, total illnesses, and median illnesses per
-outbreak. I also proposed repeating the comparison after excluding the
-three largest outbreaks.
-
-I used OpenAI Codex to turn that plan into R code. Codex wrote the code
-that converted the CDC records into an outbreak-level table, checked for
-missing or invalid onset months and illness counts, and calculated the
-monthly summaries. It also wrote the code to rank the outbreaks by case
-count, recalculate monthly totals after the exclusions, and plot both
-sets of totals. Codex drafted the analysis plan and vignette, revised the
-findings and limitations, and built the pkgdown pages.
+In my proposal, I chose the research question, the monthly measures to
+compare, and the analysis excluding the three largest outbreaks. OpenAI
+Codex wrote the R code that turned the nested CDC records into one row
+per outbreak, checked for missing or invalid onset months and illness
+counts, and ranked outbreaks by case count so the monthly totals could
+be recalculated after the exclusions. Codex also helped prepare the
+monthly summaries, figure, and initial vignette draft, and built the
+pkgdown page.

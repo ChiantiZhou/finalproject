@@ -146,15 +146,16 @@ Three outbreak reports excluded in the sensitivity analysis. {.table
 
 ``` r
 
-par(mar = c(4, 6, 1, 1), las = 1)
+par(mar = c(4, 7, 2, 1), las = 1)
 barplot(
   rbind(monthly[["Reported illnesses"]], monthly[["Illnesses after exclusions"]]),
   beside = TRUE, names.arg = month.abb, col = c("#234D75", "#5CA394"),
-  border = NA, yaxt = "n", ylab = "Reported primary illnesses",
+  border = NA, yaxt = "n",
   ylim = c(0, 450000)
 )
 ticks <- seq(0, 400000, by = 100000)
-axis(2, at = ticks, labels = format(ticks, big.mark = ",", trim = TRUE))
+axis(2, at = ticks, labels = format(ticks, big.mark = ",", scientific = FALSE, trim = TRUE))
+mtext("Reported primary illnesses", side = 2, line = 5, las = 0)
 legend("topright", c("All outbreaks", "After excluding the three largest"),
        fill = c("#234D75", "#5CA394"), bty = "n", border = NA)
 ```
@@ -171,24 +172,40 @@ had the most outbreaks (624) and shared the highest median (12) with
 June. Across all waterborne reports the median was 9 illnesses, the
 middle half ranged from 3 to 31, and counts ranged from 2 to 403,000.
 
-The March 1993 Wisconsin outbreak accounted for **96.2% of March’s
-total** and 61.6% of illnesses across all months. Excluding it and the
-next two largest reports reduced March’s total to 16,084 and shifted the
-peak to **July, with 47,020 illnesses**. The March peak is therefore
-attributable primarily to one outbreak. July’s peak in the sensitivity
-analysis coincides with the highest outbreak count and a relatively high
-median size.
+March had the most illnesses even though July had almost three times as
+many outbreaks. One outbreak in Wisconsin in March 1993 accounted for
+**96.2% of March’s illnesses** and 61.6% of the total across all months.
+After I removed the three largest outbreaks, March dropped to 16,084
+illnesses and **July had the highest total, at 47,020**. July also had
+the most outbreaks and shared the highest median outbreak size with
+June.
+
+These summaries answer different questions. The outbreak count tells me
+which onset months were most common among reported outbreaks. The
+illness total shows how many people were affected, including people in
+unusually large outbreaks. Looking at both helped me see how much the
+March result depended on a single event.
 
 ## Limitations
 
-The totals describe detected, investigated, and reported outbreaks. They
-cannot estimate population incidence without denominators and
-information on unreported illness. Reporting practices, surveillance
-coverage, and outbreak definitions can vary across jurisdictions and
-decades. Assigning all illnesses to the first onset month can
-concentrate a multi-month outbreak’s count in a single month. Removing
-the largest reports shows how sensitive the peak is to extreme events,
-which still contribute to public health burden. A follow-up could
-compare monthly patterns within reporting eras and water exposure
-settings to assess how consistently the summer pattern appears. [CDC
-guidance on NORS data](https://www.cdc.gov/nors/data/).
+These data cover outbreaks that were detected and reported, so I can’t
+use these counts to tell which month had the highest risk of getting
+sick. Reporting may also have changed over time and varied by place. I
+counted all illnesses from each outbreak in the month when the first
+reported illness started. This means an outbreak that lasted several
+months still contributes its entire count to one month. If I were to
+extend this analysis, I’d check whether July still stands out when I
+compare different decades and look at drinking-water and
+recreational-water outbreaks separately. [CDC guidance on NORS
+data](https://www.cdc.gov/nors/data/).
+
+## Use of AI
+
+In my proposal, I chose the research question, the monthly measures to
+compare, and the analysis excluding the three largest outbreaks. OpenAI
+Codex wrote the R code that turned the nested CDC records into one row
+per outbreak, checked for missing or invalid onset months and illness
+counts, and ranked outbreaks by case count so the monthly totals could
+be recalculated after the exclusions. Codex also helped prepare the
+monthly summaries, figure, and initial vignette draft, and built the
+pkgdown page.

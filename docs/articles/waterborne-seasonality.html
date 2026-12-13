@@ -35,8 +35,9 @@
 <li class="active nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
-<li><a class="dropdown-item" href="../articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
-    <li><a class="dropdown-item" href="../articles/project_plan.html">Waterborne outbreak analysis plan</a></li>
+<li><a class="dropdown-item" href="../articles/galton-family-heights.html">Parental Height and Adult Height in Sons and Daughters</a></li>
+    <li><a class="dropdown-item" href="../articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
+    <li><a class="dropdown-item" href="../articles/project_plan.html">BST260 Final Project Analysis Plan</a></li>
     <li><a class="dropdown-item" href="../articles/proposal.html">BST260 Final Project Proposal</a></li>
     <li><a class="dropdown-item" href="../articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
     <li><a class="dropdown-item" href="../articles/waterborne-seasonality.html">Do a Few Large Outbreaks Drive the Peak in Reported Waterborne Disease Cases?</a></li>
@@ -343,8 +344,7 @@
 <p>These data cover outbreaks that were detected and reported, so I can’t use these counts to tell which month had the highest risk of getting sick. Reporting may also have changed over time and varied by place. I counted all illnesses from each outbreak in the month when the first reported illness started. This means an outbreak that lasted several months still contributes its entire count to one month. If I were to extend this analysis, I’d check whether July still stands out when I compare different decades and look at drinking-water and recreational-water outbreaks separately. <a href="https://www.cdc.gov/nors/data/" class="external-link">CDC guidance on NORS data</a>.</p>
 </section><section class="level2"><h2 id="use-of-ai">Use of AI<a class="anchor" aria-label="anchor" href="#use-of-ai"></a>
 </h2>
-<p>In my proposal, I chose the research question and planned to compare monthly outbreak counts, total illnesses, and median illnesses per outbreak. I also proposed repeating the comparison after excluding the three largest outbreaks.</p>
-<p>I used OpenAI Codex to turn that plan into R code. Codex wrote the code that converted the CDC records into an outbreak-level table, checked for missing or invalid onset months and illness counts, and calculated the monthly summaries. It also wrote the code to rank the outbreaks by case count, recalculate monthly totals after the exclusions, and plot both sets of totals. Codex drafted the analysis plan and vignette, revised the findings and limitations, and built the pkgdown pages.</p>
+<p>In my proposal, I chose the research question, the monthly measures to compare, and the analysis excluding the three largest outbreaks. OpenAI Codex wrote the R code that turned the nested CDC records into one row per outbreak, checked for missing or invalid onset months and illness counts, and ranked outbreaks by case count so the monthly totals could be recalculated after the exclusions. Codex also helped prepare the monthly summaries, figure, and initial vignette draft, and built the pkgdown page.</p>
 </section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);

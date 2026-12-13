@@ -2,12 +2,13 @@ pandoc: '3.10'
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
+  galton-family-heights: galton-family-heights.html
   instructions: instructions.html
   project_plan: project_plan.html
   proposal: proposal.html
   stubs: stubs.html
   waterborne-seasonality: waterborne-seasonality.html
-last_built: 2026-12-10T07:00Z
+last_built: 2026-12-13T06:17Z
 urls:
   reference: https://ChiantiZhou.github.io/finalproject/reference
   article: https://ChiantiZhou.github.io/finalproject/articles
