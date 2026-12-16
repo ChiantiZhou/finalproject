@@ -36,10 +36,8 @@
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
 <li><a class="dropdown-item" href="articles/galton-family-heights.html">Parental Height and Adult Height in Sons and Daughters</a></li>
-    <li><a class="dropdown-item" href="articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
     <li><a class="dropdown-item" href="articles/project_plan.html">BST260 Final Project Analysis Plan</a></li>
     <li><a class="dropdown-item" href="articles/proposal.html">BST260 Final Project Proposal</a></li>
-    <li><a class="dropdown-item" href="articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
     <li><a class="dropdown-item" href="articles/waterborne-seasonality.html">Do a Few Large Outbreaks Drive the Peak in Reported Waterborne Disease Cases?</a></li>
   </ul>
 </li>
@@ -60,10 +58,29 @@
 <div class="page-header"><h1 id="finalproject">finalproject<a class="anchor" aria-label="anchor" href="#finalproject"></a>
 </h1></div>
 <p>Zihan Zhou · BST260 Final Project · Fall 2026</p>
-<p>This project examines whether a few unusually large outbreaks drive the calendar-month peak in reported U.S. waterborne outbreak illnesses. In the CDC snapshot for 1971–2023, March leads in reported illnesses. A single Wisconsin outbreak accounts for 96.2% of the March total. After excluding the three largest outbreaks nationwide, July has the highest total.</p>
-<p>Read the <a href="https://chiantizhou.github.io/finalproject/articles/waterborne-seasonality.html" class="external-link">waterborne outbreak analysis</a> and the <a href="https://chiantizhou.github.io/finalproject/articles/project_plan.html" class="external-link">analysis plan</a>.</p>
-<p>The <a href="https://chiantizhou.github.io/finalproject/articles/galton-family-heights.html" class="external-link">family height analysis</a> uses Galton’s historical data to compare how each parent’s height is associated with adult height in sons and daughters, accounting for siblings in the same family when estimating uncertainty.</p>
-<p>To rebuild the site from the repository root, install Quarto and the R packages listed under <code>Suggests</code> in <code>DESCRIPTION</code>, then run <code><a href="https://pkgdown.r-lib.org/reference/build_site.html" class="external-link">pkgdown::build_site()</a></code>. The analysis uses the CDC snapshot bundled with the package.</p>
+<p>This project asks two questions. Can a few unusually large waterborne outbreaks determine which month has the most reported illnesses? And does the association between parents’ heights and adult height differ between sons and daughters?</p>
+<div class="section level2">
+<h2 id="a-single-outbreak-drove-the-march-peak">A single outbreak drove the March peak<a class="anchor" aria-label="anchor" href="#a-single-outbreak-drove-the-march-peak"></a>
+</h2>
+<p>In U.S. reports from 1971–2023, March had the most illnesses (419,084). One Wisconsin outbreak accounted for 96.2% of that total. After excluding the three largest outbreaks nationwide, July led with 47,020 illnesses. July also had the most reported outbreaks. <a href="https://chiantizhou.github.io/finalproject/articles/waterborne-seasonality.html" class="external-link">Read the outbreak analysis</a> · <a href="https://data.cdc.gov/Foodborne-Waterborne-and-Related-Diseases/NORS/5xkq-dg7x" class="external-link">CDC outbreak data</a></p>
+<div class="float">
+<img src="https://chiantizhou.github.io/finalproject/articles/waterborne-seasonality_files/figure-html/unnamed-chunk-4-1.png" alt="Reported illnesses by month, before and after excluding the three largest outbreaks"><div class="figcaption">Reported illnesses by month, before and after excluding the three largest outbreaks</div>
+</div>
+</div>
+<div class="section level2">
+<h2 id="taller-parents-tended-to-have-taller-adult-children">Taller parents tended to have taller adult children<a class="anchor" aria-label="anchor" href="#taller-parents-tended-to-have-taller-adult-children"></a>
+</h2>
+<p>Among 934 adult children in 205 families, both parents’ heights were positively associated with adult child height after accounting for the other parent’s height. For both parents, the family-clustered 95% confidence interval for the difference between the sons’ and daughters’ slopes included zero. <a href="https://chiantizhou.github.io/finalproject/articles/galton-family-heights.html" class="external-link">Read the family height analysis</a> · <a href="https://friendly.github.io/HistData/reference/GaltonFamilies.html" class="external-link">HistData dataset documentation</a></p>
+<div class="float">
+<img src="https://chiantizhou.github.io/finalproject/articles/galton-family-heights_files/figure-html/unnamed-chunk-3-1.png" alt="Scatterplots of adult child height against each parent’s height with fitted lines for sons and daughters"><div class="figcaption">Scatterplots of adult child height against each parent’s height with fitted lines for sons and daughters</div>
+</div>
+</div>
+<div class="section level2">
+<h2 id="project-materials">Project materials<a class="anchor" aria-label="anchor" href="#project-materials"></a>
+</h2>
+<p><a href="https://chiantizhou.github.io/finalproject/articles/proposal.html" class="external-link">Original proposal</a> · <a href="https://chiantizhou.github.io/finalproject/articles/project_plan.html" class="external-link">Analysis plan</a> · <a href="https://github.com/ChiantiZhou/finalproject" class="external-link">GitHub repository</a></p>
+<p>To rebuild the site, install Quarto and the packages listed under <code>Suggests</code> in <code>DESCRIPTION</code>, then run <code><a href="https://pkgdown.r-lib.org/reference/build_site.html" class="external-link">pkgdown::build_site()</a></code> from the repository root.</p>
+</div>
 </div>
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>
