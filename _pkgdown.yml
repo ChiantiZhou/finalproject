@@ -1,4 +1,13 @@
 url: https://ChiantiZhou.github.io/finalproject/
 template:
   bootstrap: 5
+navbar:
+  components:
+    articles:
+      text: Articles
+      menu:
+        - text: Do a Few Large Outbreaks Drive the Peak in Reported Waterborne Disease Cases?
+          href: articles/waterborne-seasonality.html
+        - text: Parental Height and Adult Height in Sons and Daughters
+          href: articles/galton-family-heights.html
 
